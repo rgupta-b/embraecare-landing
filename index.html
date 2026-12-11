@@ -972,11 +972,98 @@ html,body{overflow-x:clip}
 
 .skip:focus{position:fixed;top:8px;left:8px;width:auto;height:auto;clip:auto;z-index:999;padding:10px 14px;background:var(--white);color:var(--phyto)}
 .hicons:empty{min-width:1px}
-.soon{margin-top:22px;padding:18px 20px;border:1px solid var(--line);border-radius:4px;background:var(--off)}
-.soon b{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--phyto);font-weight:600}
-.soon p{margin-top:8px;font-size:14px;line-height:1.6}
-.soon a{color:var(--phyto);text-decoration:underline;text-underline-offset:3px}
+.buy .btn{margin-top:0}
+.soon-note{margin-top:16px;font-size:13px;line-height:1.6;color:#5b6663}
+.soon-note a{color:var(--phyto);text-decoration:underline;text-underline-offset:3px}
 
+#checkout{--muted:#6b7572;--bd:#d9dedc;--err:#c0392b;--r:6px;font-family:var(--font);font-size:14px;line-height:1.5;color:var(--ink);background:#fff;letter-spacing:normal;text-transform:none}
+#checkout [hidden]{display:none}
+#checkout *{box-sizing:border-box;margin:0;padding:0}
+#checkout a{color:var(--phyto)}
+#checkout button,#checkout input,#checkout select{font:inherit;color:inherit;letter-spacing:normal;text-transform:none}
+#checkout .ck-h{border-bottom:1px solid var(--bd)}
+#checkout .ck-h-in{max-width:1100px;margin:0 auto;padding:20px 24px;display:flex;align-items:center;justify-content:space-between}
+#checkout .ck-logo{display:block;line-height:0}
+#checkout .ck-logo img{height:30px;width:auto}
+#checkout .ck-bag{display:grid;place-items:center;width:36px;height:36px;color:var(--phyto)}
+#checkout .ck-bag svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+#checkout .ck{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100vh - 71px)}
+#checkout .ck-main{padding:38px 38px 32px 24px;display:flex;justify-content:flex-end}
+#checkout .ck-main>div{width:100%;max-width:540px}
+#checkout .ck-side{background:var(--off);border-left:1px solid var(--bd);padding:38px 24px 32px 38px}
+#checkout .ck-side>div{max-width:440px;position:sticky;top:38px}
+#checkout .sec{margin-bottom:32px}
+#checkout .sec-t{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+#checkout h2{font-size:21px;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+#checkout .sec-t a{font-size:14px}
+#checkout .ck-sub{color:var(--muted);font-size:13px;margin:-8px 0 14px}
+#checkout .fld{position:relative;margin-bottom:12px}
+#checkout .fld input,#checkout .fld select{width:100%;height:52px;padding:22px 13px 6px;border:1px solid var(--bd);border-radius:var(--r);background:#fff;outline:none;transition:border-color .15s,box-shadow .15s;-webkit-appearance:none;appearance:none}
+#checkout .fld label{position:absolute;left:14px;top:16px;color:var(--muted);pointer-events:none;transition:all .15s;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 28px)}
+#checkout .fld input:focus,#checkout .fld select:focus{border-color:var(--phyto);box-shadow:0 0 0 1px var(--phyto)}
+#checkout .fld input:not(:placeholder-shown)+label,#checkout .fld input:focus+label,#checkout .fld.sel label{top:7px;font-size:12px}
+#checkout .fld.sel::after{content:'';position:absolute;right:16px;top:22px;width:7px;height:7px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);pointer-events:none}
+#checkout .fld.sel select{padding-right:36px;cursor:pointer}
+#checkout .fld.bad input,#checkout .fld.bad select{border-color:var(--err);box-shadow:0 0 0 1px var(--err)}
+#checkout .fld .ck-msg{display:none;color:var(--err);font-size:12px;margin-top:5px}
+#checkout .fld.bad .ck-msg{display:block}
+#checkout .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#checkout .row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+#checkout .chk{display:flex;align-items:center;gap:10px;margin:4px 0 12px;cursor:pointer;user-select:none}
+#checkout .chk input{width:18px;height:18px;accent-color:var(--phyto);flex:none}
+#checkout .box{border:1px solid var(--bd);border-radius:var(--r);overflow:hidden}
+#checkout .empty{background:var(--off);border-radius:var(--r);padding:16px;color:var(--muted)}
+#checkout .opt{display:flex;align-items:center;gap:12px;padding:16px;cursor:pointer;border-bottom:1px solid var(--bd)}
+#checkout .opt:last-child{border-bottom:0}
+#checkout .opt input{width:18px;height:18px;accent-color:var(--phyto);flex:none}
+#checkout .opt.on{background:#f1f8f6;outline:1px solid var(--phyto);outline-offset:-1px;position:relative}
+#checkout .opt .grow{flex:1}
+#checkout .opt .pills{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+#checkout .pill{font-size:10px;font-weight:600;letter-spacing:.06em;border:1px solid var(--bd);background:#fff;border-radius:3px;padding:3px 6px;color:var(--ink)}
+#checkout .pay-note{background:var(--off);padding:22px 24px;text-align:center;color:var(--ink);border-top:1px solid var(--bd)}
+#checkout .pay-note svg{width:150px;height:auto;margin:0 auto 12px;display:block;fill:none;stroke:var(--muted);stroke-width:1.3}
+#checkout .billing-form{padding:16px 16px 4px;background:var(--off);border-top:1px solid var(--bd)}
+#checkout .billing-form[hidden]{display:none}
+#checkout .pay{width:100%;height:56px;margin-top:4px;border:0;border-radius:var(--r);background:var(--phyto);color:#fff;font-size:16px;font-weight:600;letter-spacing:.02em;cursor:pointer;transition:background .2s}
+#checkout .pay:hover{background:var(--phyto-deep)}
+#checkout .notice{display:none;margin-top:16px;padding:14px 16px;border-radius:var(--r);background:#fff7e6;border:1px solid #f0d9a8;color:#5c4813;font-size:13.5px}
+#checkout .notice.on{display:block}
+#checkout .notice b{display:block;margin-bottom:2px}
+#checkout .ck-foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--bd);display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12.5px}
+#checkout .ck-foot a{text-decoration:underline;text-underline-offset:2px}
+#checkout .ck-line{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+#checkout .thumb{position:relative;width:64px;height:64px;flex:none;border:1px solid var(--bd);border-radius:8px;background:#fff;display:grid;place-items:center}
+#checkout .thumb svg{width:34px;height:52px}
+#checkout .ck-badge{position:absolute;top:-9px;right:-9px;min-width:21px;height:21px;padding:0 6px;border-radius:11px;background:rgba(37,50,47,.85);color:#fff;font-size:12px;font-weight:600;display:grid;place-items:center}
+#checkout .ck-line .nm{flex:1}
+#checkout .ck-line .nm b{display:block;font-weight:500}
+#checkout .ck-line .nm small{color:var(--muted);font-size:12.5px}
+#checkout .disc{display:flex;gap:10px;margin-bottom:8px}
+#checkout .disc .fld{flex:1;margin:0}
+#checkout .disc button{flex:none;padding:0 18px;height:52px;border:1px solid var(--bd);border-radius:var(--r);background:#edf0ef;color:var(--muted);font-weight:600;cursor:pointer}
+#checkout .disc button:hover{background:#e3e8e6}
+#checkout .disc-msg{display:none;color:var(--err);font-size:12.5px;margin-bottom:8px}
+#checkout .disc-msg.on{display:block}
+#checkout .tot{margin-top:18px}
+#checkout .tot div{display:flex;justify-content:space-between;margin-bottom:9px}
+#checkout .tot .muted{color:var(--muted);font-size:13px}
+#checkout .tot .grand{margin-top:14px;font-size:19px;font-weight:600;align-items:baseline}
+#checkout .tot .grand small{font-size:12px;color:var(--muted);font-weight:400;margin-right:8px}
+#checkout .tax{color:var(--muted);font-size:13px;margin-top:-4px}
+#checkout .ck-toggle{display:none}
+@media (max-width:999px){#checkout .ck{display:block;min-height:0}
+#checkout .ck-main{padding:22px 20px 32px;justify-content:center}
+#checkout .ck-side{display:none}
+#checkout .ck-toggle{display:block;background:var(--off);border-bottom:1px solid var(--bd)}
+#checkout .ck-toggle summary{list-style:none;cursor:pointer;max-width:540px;margin:0 auto;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;color:var(--phyto)}
+#checkout .ck-toggle summary::-webkit-details-marker{display:none}
+#checkout .ck-toggle summary b{color:var(--ink);font-size:17px;font-weight:600}
+#checkout .ck-toggle summary .lb::after{content:' ▾';font-size:11px}
+#checkout .ck-toggle[open] summary .lb::after{content:' ▴'}
+#checkout .ck-toggle .inner{max-width:540px;margin:0 auto;padding:6px 20px 20px}
+#checkout .ck-h-in{padding:16px 20px}}
+@media (max-width:520px){#checkout .row3{grid-template-columns:1fr}}
+#checkout[hidden],#shop[hidden]{display:none}
 </style>
 </head>
 <body class="template-product">
@@ -1088,7 +1175,8 @@ html,body{overflow-x:clip}
   </defs>
 </svg>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="gelg2" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#DDF2EE"/><stop offset="1" stop-color="#9ED8CC"/></radialGradient><symbol id="gelsym" viewBox="0 0 200 160"><path d="M20 98C8 70 36 34 78 40c20 3 28 16 52 10 34-8 62 22 44 56-12 24-34 24-60 30-28 6-30-8-60-4-30 4-44-12-34-34z" fill="url(#gelg2)"/><path d="M52 66c14-14 34-18 56-14" stroke="#fff" stroke-opacity=".85" stroke-width="5" fill="none" stroke-linecap="round"/></symbol></defs></svg>
-<div class="announce" role="region" aria-label="Announcement" style="position:relative">COMING SOON · FREE SHIPPING ON ORDERS ABOVE ₹999 🚚</div>
+<div id="shop">
+<div class="announce" role="region" aria-label="Announcement" style="position:relative">FREE SHIPPING ON ORDERS ABOVE ₹999 🚚</div>
 <div class="section-header"><header class="header">
   <div class="header-in">
     <nav class="nav-wrap" aria-label="Primary">
@@ -1169,10 +1257,12 @@ html,body{overflow-x:clip}
           <div class="spanel" id="sp2" role="tabpanel" aria-labelledby="sg2"><ul class="hgrid rt"><li><span class="md ic"><svg viewBox="0 0 48 48"><path d="M20 6h12v6H20zM26 12v6M16 18h20v24a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3z"/><path d="M22 30h8"/></svg></span><div class="tx"><b><i>01</i>Pump</b></div></li><li><span class="md ic"><svg viewBox="0 0 48 48"><path d="M10 30q6-14 14-14t14 14"/><path d="M14 36q10 6 20 0"/><circle cx="24" cy="26" r="3"/></svg></span><div class="tx"><b><i>02</i>Massage</b></div></li><li><span class="md ic"><svg viewBox="0 0 48 48"><path d="M24 6C16 16 11 22 11 29a13 13 0 0 0 26 0C37 22 32 16 24 6z"/><path d="M18 31a6 6 0 0 0 6 6"/></svg></span><div class="tx"><b><i>03</i>Rinse</b></div></li></ul><p class="cta-c"><a class="seeall" href="#howto" data-open="it3">See how to use in detail →</a></p></div>
           <div class="blk"><h2>Made for</h2><ul class="mrow m3"><li><span class="md ic"><svg viewBox="0 0 48 48"><path d="M7 17h22a4.5 4.5 0 1 0-4.5-4.5"/><path d="M7 24h31a4.5 4.5 0 1 1-4.5 4.5"/><path d="M7 31h16a4 4 0 1 1-4 4"/></svg></span><b>Daily buildup</b></li><li><span class="md ic"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="6.5"/><path d="M24 9v5M24 34v5M9 24h5M34 24h5M13.4 13.4l3.5 3.5M31.1 31.1l3.5 3.5M13.4 34.6l3.5-3.5M31.1 16.9l3.5-3.5"/></svg></span><b>Hot, humid days</b></li><li><span class="md ic"><svg viewBox="0 0 48 48"><rect x="6" y="22" width="9" height="20"/><rect x="17" y="12" width="11" height="30"/><rect x="30" y="26" width="8" height="16"/><path d="M4 42h40M21 18h3M21 24h3M21 30h3"/></svg></span><b>Post-commute cleansing</b></li></ul></div>
         </div>
-        <div class="soon" role="note">
-          <b>Launching soon</b>
-          <p>Online orders are not open yet. For product enquiries, write to <a href="mailto:care@embraecare.com">care@embraecare.com</a> or WhatsApp <a href="https://wa.me/918600411991">+91 86004 11991</a>.</p>
-        </div>
+        <form class="buy" id="buyForm">
+          <input type="hidden" name="qty" value="1" id="qIn">
+          <div class="qty" aria-label="Quantity"><button type="button" id="qm" aria-label="Decrease">−</button><span id="qv">1</span><button type="button" id="qp" aria-label="Increase">+</button></div>
+          <button class="btn" type="submit">Buy it now</button>
+        </form>
+        <p class="soon-note">For product enquiries, write to <a href="mailto:care@embraecare.com">care@embraecare.com</a> or WhatsApp <a href="https://wa.me/918600411991">+91 86004 11991</a>.</p>
       </div>
     </div>
   </div>
@@ -1301,6 +1391,7 @@ html,body{overflow-x:clip}
     </div>
   </div>
 </footer></div>
+</div>
 <script>
 (function(){
   var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
@@ -1322,6 +1413,10 @@ html,body{overflow-x:clip}
   function g(i){ gi=(i+pans.length)%pans.length; pans.forEach(function(p,k){p.classList.toggle('on',k===gi)}); ths.forEach(function(t,k){t.classList.toggle('on',k===gi)}); }
   ths.forEach(function(t,k){ t.addEventListener('click',function(){g(k)}); });
   $('#gp').addEventListener('click',function(){g(gi-1)}); $('#gn').addEventListener('click',function(){g(gi+1)});
+  /* quantity for Buy it now */
+  var q=1; function setQ(n){ q=Math.max(1,Math.min(9,n)); $('#qv').textContent=q; $('#qIn').value=q; }
+  $('#qm').addEventListener('click',function(){setQ(q-1)}); $('#qp').addEventListener('click',function(){setQ(q+1)});
+  $('#buyForm').addEventListener('submit',function(e){ e.preventDefault(); location.hash='checkout?qty='+q; });
   /* tabs */
   function tabs(sel){ var bs=$$(sel); bs.forEach(function(b){ b.addEventListener('click',function(){ bs.forEach(function(x){ x.setAttribute('aria-selected',x===b); $('#'+x.getAttribute('aria-controls')).classList.toggle('on',x===b); }); }); }); }
   tabs('.seg button'); tabs('.itab');
@@ -1335,6 +1430,151 @@ html,body{overflow-x:clip}
     m.textContent=$('#leadInput').checkValidity()?'Thank you. Sign-ups open at launch; write to care@embraecare.com to hear first.':'Please enter a valid email address.'; });
   /* links with no destination yet do not jump to the top */
   document.addEventListener('click',function(e){ var a=e.target.closest('a[href="#"]'); if(a) e.preventDefault(); });
+})();
+</script>
+<div id="checkout" hidden>
+<header class="ck-h"><div class="ck-h-in">
+  <a class="ck-logo" href="#top"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjQ3LjE2MSA0Ni41MDAgOTA1LjczMCAxODQuNTY0IiB3aWR0aD0iOTA1LjczIiBoZWlnaHQ9IjE4NC41NiI+PHBhdGggZmlsbD0iIzA2NEY0MyIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNMzM0LjA0OCwyMTkuOTAzQzMzMy41MzcsMjE3Ljk0NyAzMzMuMDg4LDIxNi4yNDAgMzMzLjA4OCwyMTMuOTczTDMzMy4xMjYsNjEuMjMyQzMzMy4xMjYsNTcuOTQyIDMzNC4xOTcsNTQuOTAyIDMzNi4xMDMsNTIuNjIxQzMzOC40OTYsNDkuNzgxIDM0Mi4yNzIsNDkuMDIwIDM0NS44MzUsNDkuMzMyQzM0Ni4wOTcsNDguNDcyIDM0Ni4wOTcsNDcuNzI1IDM0NS44NDgsNDYuNzQwTDMxNS4wODMsNDYuODkwQzMwOS43MDAsNDYuOTE1IDMwNS4wNTIsNDkuODQzIDMwMS43MTMsNTMuODU1QzI5Ny45MDAsNTguNDQxIDI5NS41OTUsNjMuNzExIDI5My44MjYsNjkuNDQ0QzI5MS4xOTYsNzcuOTY2IDI4OS42MTQsODYuNDUyIDI4OC44NzksOTUuMzk5TDI4Ni4zNjIsMTI2LjMyNUMyODQuODI5LDE0NS4xOTEgMjgyLjgyMywxNjkuNDUxIDI3NC45ODUsMTg2LjEzNUMyNzAuMjc2LDE5Ni4xNzggMjY0LjE1NywyMDMuNTE4IDI1Mi44MTgsMjAyLjM1OUMyNDEuODQwLDIwMS4yNDkgMjM2LjEzNCwxODguNTkwIDIzMi45ODEsMTc4LjM4NUMyMzAuMDI4LDE2OC44NDAgMjI3Ljg0OCwxNTkuNDU4IDIyNi41ODksMTQ5LjUxNEwyMjIuMTUzLDExNC40NzVDMjE5Ljk5Nyw5Ny41MDQgMjE4LjQwMiw3OS45OTcgMjExLjU3NSw2NC4xOTdDMjA3LjgxMSw1NS41MDAgMjAwLjg3MSw0Ni45MTUgMTkxLjE2NCw0Ni44NjVMMTcwLjgwNCw0Ni43NjVDMTcwLjQ1NSw0Ny42NzUgMTcwLjUwNSw0OC40OTcgMTcwLjgxNiw0OS4yNThDMTczLjQ5NSw0OS4zNTcgMTc2LjExMiw0OS40MDcgMTc4LjQ2Nyw1MC45NTJDMTgxLjMwOCw1Mi44MjEgMTgzLjUyNiw1Ni4zOTcgMTgzLjUyNiw2MC4zNDdMMTgzLjU2MywyMTUuMjkzQzE4My41NjMsMjE3Ljg4NCAxODIuNjQxLDIyMC4yNTIgMTgxLjU1NywyMjIuMjQ2QzE3OS40MjYsMjI2LjE1OCAxNzUuMTAzLDIyNy42MjggMTcwLjgwNCwyMjcuMzkyQzE3MC40MzAsMjI4LjQyNiAxNzAuNDY3LDIyOS4yNjEgMTcwLjgyOCwyMzAuMTU4TDIwMy42OTksMjMwLjEzM0MyMDQuMTg1LDIyOS41MjMgMjA0LjIyMywyMjcuNTMwIDIwMy4zMzgsMjI3LjQxN0MxOTYuNTk3LDIyOC4wMzkgMTg5LjY4MSwyMjMuMDkzIDE4OS42NjksMjE1LjQ5M0wxODkuNDk0LDc2LjQyMkMyMDIuMjU0LDc1LjY0OCAyMDguNjIxLDg2LjM2NCAyMTIuNTg0LDk3LjU2N0MyMTguMTQxLDExMy4yNTQgMjE5Ljg5OCwxMzMuNDUyIDIyMS4zODEsMTUwLjQ2MUMyMjIuMzQwLDE2MS40MzkgMjIzLjM5OSwxNzEuOTgxIDIyNC45MTksMTgyLjkwOEMyMjYuOTEzLDE5Ny4xNjMgMjMyLjIzMywyMjAuODEzIDI0NC45NDMsMjI3LjY5MUMyNTQuMzc1LDIzMi43ODcgMjY1LjgxNCwyMzAuMTk1IDI3Mi42MTgsMjIyLjAzNEMyODMuMTIyLDIwOS40NDkgMjg1Ljc1MSwxODkuMzg3IDI4Ny4wNzIsMTczLjAzOUwyOTEuMjg0LDEyMS4xNjdDMjkxLjk2OSwxMTIuNjgxIDI5My4zMTUsMTA0LjY5NCAyOTUuMjcxLDk2LjUyMEMyOTcuNjUxLDg2LjU1MSAzMDMuMjMzLDc2LjAxMSAzMTQuMjM2LDc2LjM3MkwzMTQuMTg2LDIxNC44NTdDMzE0LjE4NiwyMTguMTM0IDMxMy4yMzksMjIxLjExMiAzMTEuMzMzLDIyMy41OTFDMzA4Ljk1MywyMjYuNjk0IDMwNS4yMjcsMjI3LjU3OSAzMDEuNjE0LDIyNy40NzlDMzAxLjI3NywyMjguNDI2IDMwMS4yODksMjI5LjI3MyAzMDEuNjUxLDIzMC4xNThMMzQ1LjgxMCwyMzAuMTMzQzM0Ni4xNDcsMjI5LjIyNCAzNDYuMTg0LDIyNy45NzcgMzQ1LjU2MiwyMjcuMzE3QzM0MC4zMDMsMjI3Ljk3NyAzMzUuMzgxLDIyNS4wNTAgMzM0LjA0OCwyMTkuOTAzIi8+PHBhdGggZmlsbD0iIzA2NEY0MyIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNOTEzLjM0NSwxODYuNjI4QzkxMi41ODYsMTg2LjMxNiA5MTEuODEzLDE4Ni4zNDEgOTExLjI4OSwxODYuNTAzQzkxMC43NTQsMTg2LjY3NyA5MTAuNjkyLDE4Ny41MDAgOTEwLjYxNiwxODguMTYwQzkwOS42MzIsMTk3LjEzMiA5MDcuNjAxLDIwNS41NDIgOTAzLjM0MCwyMTMuNDkzQzg5OS43MTMsMjIwLjI5NiA4OTMuMTQ3LDIyNS4xODAgODg1LjEyMiwyMjUuMjE4TDg0MC43ODgsMjI1LjQxN0w4MDkuODczLDEyNy45MTRMODM5LjYwNCwxMjcuOTc2Qzg0OS4xOTksMTI4LjIxMyA4NTguMzU3LDEyOC40NjIgODY3LjY5MCwxMjkuODk1TDg2OS4wMTEsMTE5LjA2Nkw4MzcuODcyLDEyMC42MjVMODA3LjQwNiwxMjAuNzI0TDc5Ni45NjQsODYuNzY5TDc4NS45MTIsNTEuMzgyTDgzMi4xOTEsNTEuNDQ0Qzg0My45NDAsNTEuNDU2IDg1NC4wNTgsNTYuODkwIDg2Mi40MDcsNjQuODUyQzg3MC40NDQsNzIuNTI3IDg3Ny4xNzIsODEuMDEzIDg4My43MjYsODkuOTg0Qzg4NC4yODgsOTAuMzIxIDg4NS4zMDksOTAuMjcxIDg4Ni4yNjksODkuOTcxTDg3Mi4xODgsNjEuNTg3TDg2NS40ODUsNDYuNjA5TDc0OS42MDIsNDYuNTk3Qzc0OS4yMTYsNDcuMzY5IDc0OS41NDAsNDguMzkxIDc1MC4wODgsNDkuMjAxQzc1Ny45NTEsNDguNjkxIDc2NC41NjgsNTMuMTg5IDc2Ny4wMjIsNjAuNzg5TDc4MC4xNDMsMTAxLjQ3M0w3OTUuOTkyLDE1Mi4xMTJMODE1LjY2OCwyMTQuOTUwQzgxNi42NTIsMjE4LjExNSA4MTYuODg5LDIyMS42NzkgODE1LjA4MiwyMjQuMjk1QzgxMy4zMTMsMjI2Ljg2MiA4MDkuOTg2LDIyNy40NDggODA2Ljg5NSwyMjcuNDM1QzgwNi41NDYsMjI4LjE3MSA4MDYuNTk2LDIyOS4yMTggODA3LjE3MCwyMzAuMTY0TDkxNi45MjEsMjMwLjE2NEw5MTMuMzQ1LDE4Ni42MjgiLz48cGF0aCBmaWxsPSIjMDY0RjQzIiBmaWxsLXJ1bGU9Im5vbnplcm8iIGQ9Ik0xNjIuNTUyLDE4Ny4xMjdDMTU3LjQ2NywxOTguMTQyIDE1MS41MzcsMjEwLjc5MCAxNDIuMzQxLDIxOC42NjVDMTM2Ljg1OCwyMjMuMDAxIDEzMC41NTMsMjI1LjQ2OCAxMjMuMTg5LDIyNS40NTZMODEuMDQ3LDIyNS4zNTZMODEuMDYwLDEyNy44NzhMMTExLjY2MywxMjguMDUyQzEyMC4yNDgsMTI4LjEwMiAxMjguMzg1LDEyOC41MzggMTM2Ljg3MCwxMjkuOTM0TDE0MC41NzEsMTE5LjEzMUMxMzAuMTkyLDEyMC4wNzcgMTIwLjU0OCwxMjAuNjg4IDExMC4zNjcsMTIwLjYyNkw4MS4wNjAsMTIwLjkwMEw4MS4wNzMsNTEuNzE5TDExOS42MjYsNTEuODMyQzEyOS4wNzAsNTEuODU3IDEzNy4xMzMsNTYuNTE3IDE0Mi44MjYsNjMuOTA2QzE0OS4wMDcsNzEuNzU2IDE1My4zODAsODAuNTE2IDE1Ny40MTgsODkuNjg3QzE1Ny45MDQsOTAuMjEwIDE1OC42NjQsOTAuMzM1IDE1OS40OTgsOTAuMDM1TDE1MS41MTEsNDcuMDA5TDQ2LjY1Nyw0Ni45OTdDNDYuNTk1LDQ4LjEwNiA0Ni41NTcsNDguODI4IDQ2Ljc4MSw0OS40MjdDNTAuMzgzLDQ5LjMzOSA1My44NTksNTAuMDUwIDU2LjMwMiw1Mi42NTRDNTguMzIwLDU0LjgxMCA1OS40OTEsNTcuOTAwIDU5LjQ5MSw2MS4yMzlMNTkuNTA0LDIxNC44NTFDNTkuNTA0LDIxOC4zNDAgNTguMzgyLDIyMS41MzAgNTYuMzUyLDIyMy45MTFDNTMuODk2LDIyNi44MDEgNTAuMTk1LDIyNy41NzQgNDYuNjgyLDIyNy40ODdMNDYuNjgyLDIzMC4xNjZMMTU2LjA3MiwyMzAuMTY2TDE2MC4zODMsMjA4LjUyMkwxNjQuODE5LDE4Ny4xNTJDMTY0LjE3MSwxODYuODAzIDE2Mi45NzYsMTg2LjgwMyAxNjIuNTUyLDE4Ny4xMjciLz48cGF0aCBmaWxsPSIjMDY0RjQzIiBmaWxsLXJ1bGU9Im5vbnplcm8iIGQ9Ik00NTcuODA2LDIyNS42MDFDNDUzLjE4MywyMjYuNTczIDQ0OC44ODUsMjI2Ljg5NyA0NDQuMDg3LDIyNi45MTBMMzk3LjEzNiwyMjYuOTU5TDM5Ny4xNDksMTIyLjIwNUw0MTguOTQyLDEyMi4wOTNDNDMwLjgyOSwxMjIuMDMwIDQ0Mi4yODEsMTIyLjcwMiA0NTMuODU3LDEyNS4yMjBDNDczLjA0NSwxMjkuNzE4IDQ4OC4yMjIsMTQxLjU5MyA0OTIuMDIyLDE2MS40MjlDNDk3LjIwNiwxODguNDY5IDQ4Ny4wMzksMjE5LjQwOSA0NTcuODA2LDIyNS42MDFNNDI3LjYxNSw1MS40MjlDNDM2LjgyMyw1MS40MTcgNDQ1LjY4Miw1Mi42MjUgNDU0LjIxOCw1NS43NjVDNDY3LjAzOSw2MS4wNzQgNDczLjQ2OSw2OS42MzQgNDczLjc1Niw4My45MzhDNDc0LjExNywxMDAuOTk3IDQ2Mi4wMzAsMTExLjQ3NiA0NDYuMjkyLDExNC45NjVDNDM4Ljk3OCwxMTYuNzcyIDQzMS43MzksMTE3LjQ5NCA0MjQuMTI2LDExNy41MjBMMzk3LjE0OSwxMTcuNjE5TDM5Ny4xMzYsNTEuNDQyTDQyNy42MTUsNTEuNDI5TTQ4NS42MzAsMTI5LjEzMkM0NzUuNTg3LDEyMy45OTggNDY0LjgyMSwxMjEuNDcwIDQ1My45MTksMTE5LjQ4OEw0NjguOTcxLDExNS40ODlDNDg0LjE4NSwxMTAuMTkyIDQ5NC44ODksOTguOTY2IDQ5My44NjYsODIuMzE5QzQ5My4yMzEsNzEuOTUxIDQ4Ny44OTgsNjIuODgxIDQ3OS4wODgsNTcuNDYwQzQ3Mi41MjIsNTMuNDIyIDQ2NS42MTksNTAuODgxIDQ1OC4wNDMsNDkuMzQ4QzQ0OS40OTUsNDcuNjA0IDQ0MS4yMjEsNDYuNjk1IDQzMi4zNDksNDYuNjgyTDM2Mi44MDgsNDYuNTgyQzM2Mi40ODQsNDcuNDE2IDM2Mi41NDYsNDguMjY0IDM2Mi43MjAsNDkuMjIzQzM2NS45MjIsNDkuMTI0IDM2OS4yODcsNDkuNDg2IDM3MS43OTIsNTEuNzkxQzM3NC40MDksNTQuMTk1IDM3NS42NTQsNTcuNzIyIDM3NS42NTQsNjEuNTQ3TDM3NS43MDQsMjEyLjk0MkwzNzUuMjA2LDIxNy43NTFDMzc0LjU3MCwyMjMuOTcwIDM2OS4xMjUsMjI4LjAxOCAzNjIuNzgzLDIyNy4yOTZDMzYyLjQ4NCwyMjguMjY4IDM2Mi40NTksMjI5LjMxNCAzNjIuODgzLDIzMC4xMzZMMzk1Ljg3OCwyMzAuMjI0TDQxNS43ODksMjMwLjg3Mkw0NTQuMDkzLDIzMS4zNDZDNDc2LjM0NywyMzAuMjYxIDQ5OC4wNTMsMjIwLjE5MyA1MDguMTQ2LDE5OS44NDVDNTE1LjM0OSwxODUuMzI5IDUxNS44MzQsMTY4LjE1OSA1MDkuMjgwLDE1My4yOTRDNTA0LjUzMywxNDIuNTI3IDQ5Ni4wNDcsMTM0LjQ0MSA0ODUuNjMwLDEyOS4xMzIiLz48cGF0aCBmaWxsPSIjMDY0RjQzIiBmaWxsLXJ1bGU9Im5vbnplcm8iIGQ9Ik01NzIuNjI0LDE1Ni4xODBDNTY0LjY4NywxNTguMjI0IDU1Ni43NjIsMTU4Ljc5NyA1NDguMzI3LDE1OC43NDhMNTQ4LjMyNyw1MS4zODhDNTcwLjI1Niw1MC42NjYgNTkzLjY1OCw1NS4wMzkgNjA3LjkzNyw3Mi44MzNDNjE0LjI1NSw4MS4wOTUgNjE3LjA1OSw5MC42NjQgNjE3LjE3MSwxMDEuMzE3QzYxNy40NjksMTI5LjMwMyA1OTguNzQxLDE0OS40NjUgNTcyLjYyNCwxNTYuMTgwTTYwMS4xMDgsMTY0LjQ5MkM1OTQuOTI5LDE2MS45ODcgNTg4LjYyNCwxNjEuNTY0IDU4MS42NDYsMTYwLjUxN0M1OTYuNDQ4LDE1Ni44MjggNjA5LjA5NSwxNTAuOTg0IDYyMC4wODYsMTQwLjE0NUM2MzEuMTM4LDEyOS4yNDEgNjM2Ljk5NSwxMTQuNTI1IDYzNi42MDgsOTguOTM3QzYzNi40MjIsOTEuMDc1IDYzNC45MjYsODMuNzM1IDYzMS40MjUsNzYuNzU3QzYxOS44OTksNTMuNzkzIDU4Ny4wNDEsNDYuNjA0IDU2Mi43NjgsNDYuNjE1TDUxNy41MjQsNDYuNjE1QzUxNi45MDEsNDYuNjE1IDUxNi45MDEsNDkuMDk1IDUxNy42MjQsNDkuMTMzQzUyMy4xMTgsNDguNjA5IDUyOC4xNTMsNTIuNDYwIDUyOC4xNTMsNTguNjUyTDUyOC4yNzcsMjEyLjY3N0M1MjguMjc3LDIxNS43MTcgNTI4LjIyNywyMTguMjU5IDUyNy40NjgsMjIwLjkyNUM1MjYuMTg0LDIyNS40MjMgNTIyLjE1OSwyMjcuNzkxIDUxNy41MTIsMjI3LjQ1NEM1MTYuODE0LDIyNy40MDUgNTE2LjYyNywyMjkuODM1IDUxNy4yNjIsMjMwLjEyMUw1NjAuNDI2LDIzMC4xNThDNTYwLjU1MCwyMjkuMDg2IDU2MC41NjIsMjI4LjI3NyA1NjAuMzI2LDIyNy4zODBDNTU1LjE5MiwyMjcuOTc3IDU1MC44ODAsMjI1LjMxMSA1NDkuMjk4LDIyMC42MDFDNTQ4LjUwMSwyMTguMjIxIDU0OC4zMTQsMjE1LjgyOSA1NDguMzE0LDIxMy4xNjJMNTQ4LjMzOSwxNjQuNjkyTDU2NS4xODUsMTY0LjgxNkM1NzAuNzU1LDE2NC44NTMgNTc2LjAzOCwxNjUuNzg4IDU4MS40MDksMTY3LjI0NUM1OTYuNDI0LDE3MS4yMjAgNjA0Ljk4NCwxODIuMDExIDYxMC43NTQsMTk2LjMwM0w2MTYuODIyLDIxNS42NDJMNjIxLjA5NSwyMzAuMTQ2TDY0My4zODcsMjMwLjAzM0w2MzQuNTE1LDIwNC4wNjZDNjI4LjQ4NCwxODUuNzQ5IDYyMC4xNjAsMTcwLjg4NCA2MDEuMTA4LDE2NC40OTIiLz48cGF0aCBmaWxsPSIjMDY0RjQzIiBmaWxsLXJ1bGU9Im5vbnplcm8iIGQ9Ik02NzUuMDU3LDE2Ni42NzZMNjg0LjExNiwxMzguMDc5TDcwOS4xNjEsNjYuMDcwTDczNC44MjksMTQ0LjU1OUw3NDIuMDMyLDE2Ni42NjNMNjc1LjA1NywxNjYuNjc2TTc3OC4zNjcsMjE1LjI3Mkw3NTUuOTAwLDE0Ni42MzlMNzQyLjY2NywxMDcuMjAyTDcyMi41NDMsNDYuNTU3TDY5NS4wMTgsNDYuNjA3QzY5NC43NDQsNDcuNjY2IDY5NC43OTQsNDguMzg5IDY5NS4xNDMsNDkuMTk4QzY5Ny4zODUsNDkuMDg2IDY5OS43OTEsNDkuNDg1IDcwMS4zNDgsNTEuMTU1QzcwMy42NDEsNTMuNjEwIDcwMy45MDIsNTYuOTEyIDcwMi44NjgsNTkuOTkwTDY5My45ODQsODYuMjk0TDY3Ny4xMzgsMTM0LjE3OUw2NjEuNzExLDE3OC4yNTJMNjU1LjMzMSwyMDEuOTE0QzY1My41MDAsMjExLjM1OSA2NTMuMTg5LDIyMC42NDMgNjU0Ljg4MywyMzAuMTYyTDY3Ni40NDAsMjMwLjA3NEM2NzEuMjU2LDIyMC42NDMgNjY4LjgwMSwyMTAuNTEyIDY2OS4yMzcsMTk5LjczM0M2NjkuMTYzLDE5MS4yNjEgNjcwLjc5NSwxODMuMjM2IDY3Mi43MjcsMTc1LjEyNEw3NDQuNTM2LDE3NS4xMTFMNzU2LjU0OCwyMTQuOTcyQzc1Ny40MjAsMjE3Ljg2NCA3NTcuNDcwLDIyMC42ODAgNzU2LjI5OSwyMjMuMzIxQzc1NC41MDQsMjI2LjQ3MyA3NTEuMTAzLDIyNy43NTcgNzQ3LjM5MCwyMjcuMzA5Qzc0Ni45OTEsMjI4LjI1NSA3NDYuOTc4LDIyOS40MjcgNzQ3LjM5MCwyMzAuMTYyTDc5My4zNDQsMjMwLjE0OUM3OTMuNDU2LDIyOS4wOTAgNzkzLjQ4MSwyMjguMjkzIDc5My4yNDQsMjI3LjQwOEM3ODUuNTE4LDIyNy44ODIgNzgwLjY3MiwyMjIuMzM2IDc3OC4zNjcsMjE1LjI3MiIvPjxwYXRoIGZpbGw9IiMwNjRGNDMiIGZpbGwtcnVsZT0ibm9uemVybyIgZD0iTTkzMy41OTMsNDYuNTc0TDkzNi4yMTAsNDYuNTc0TDk0My41NDksNjEuNDc3TDk1MC43NjQsNDYuNTc0TDk1My40NDMsNDYuNTc0TDk1My40NDMsNjYuOTEwTDk1MC44MjcsNjYuOTEwTDk1MC44MjcsNTEuNDQ3TDk0NC4yNjAsNjUuNTc3TDk0Mi44NTEsNjUuNTc3TDkzNi4yMTAsNTEuNzk1TDkzNi4yMTAsNjYuOTEwTDkzMy41OTMsNjYuOTEwTDkzMy41OTMsNDYuNTc0TTkyMi43MTUsNDguOTA0TDkxNi45MjEsNDguOTA0TDkxNi45MjEsNDYuNTc0TDkzMS4wNTEsNDYuNTc0TDkzMS4wNTEsNDguOTA0TDkyNS4yNTcsNDguOTA0TDkyNS4yNTcsNjYuOTEwTDkyMi43MTUsNjYuOTEwTDkyMi43MTUsNDguOTA0Ii8+PC9zdmc+" alt="EMBRAE" width="150" height="30"></a>
+  <a class="ck-bag" href="#buy" aria-label="Back to product"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></a>
+</div></header>
+
+<details class="ck-toggle">
+  <summary><span class="lb">Order summary</span><b data-total>₹899.00</b></summary>
+  <div class="inner"><div class="ck-line"><span class="thumb"><svg viewBox="0 0 220 320" aria-hidden="true"><use href="#p-reset"/></svg><span class="ck-badge" data-qty>1</span></span>
+        <span class="nm"><b>Reset Cleanser</b><small>100 ml</small></span><span data-line>₹899.00</span></div>
+      <div class="disc"><div class="fld"><input id="disc-m" type="text" placeholder=" " autocomplete="off"><label for="disc-m">Discount code</label></div><button type="button" data-disc>Apply</button></div>
+      <p class="disc-msg" role="alert">Enter a valid discount code</p>
+      <div class="tot">
+        <div><span>Subtotal · <span data-items>1 item</span></span><span data-sub>₹899.00</span></div>
+        <div><span>Shipping</span><span class="muted" data-ship>Enter shipping address</span></div>
+        <div class="grand"><span>Total</span><span><small>INR</small><span data-total>₹899.00</span></span></div>
+        <p class="tax">MRP inclusive of all taxes</p>
+      </div></div>
+</details>
+
+<div class="ck">
+  <main class="ck-main"><div>
+    <form id="ck" novalidate>
+      <section class="sec">
+        <div class="sec-t"><h2>Contact</h2></div>
+        <div class="fld"><input id="email" name="email" type="email" placeholder=" " autocomplete="email" required><label for="email">Email</label><p class="ck-msg">Enter an email</p></div>
+        <label class="chk"><input type="checkbox" name="marketing"> Email me with news and offers</label>
+      </section>
+
+      <section class="sec">
+        <div class="sec-t"><h2>Delivery</h2></div>
+        <div class="fld sel"><select id="ship-country" name="ship-country" autocomplete="country-name"><option>India</option></select><label for="ship-country">Country/Region</label></div>
+          <div class="row2"><div class="fld"><input id="ship-first" name="ship-first" type="text" placeholder=" " autocomplete="given-name"><label for="ship-first">First name (optional)</label></div><div class="fld"><input id="ship-last" name="ship-last" type="text" placeholder=" " autocomplete="family-name" required><label for="ship-last">Last name</label></div></div>
+          <div class="fld"><input id="ship-address1" name="ship-address1" type="text" placeholder=" " autocomplete="address-line1" required><label for="ship-address1">Address</label></div>
+          <div class="fld"><input id="ship-address2" name="ship-address2" type="text" placeholder=" " autocomplete="address-line2"><label for="ship-address2">Apartment, suite, etc. (optional)</label></div>
+          <div class="row3"><div class="fld"><input id="ship-city" name="ship-city" type="text" placeholder=" " autocomplete="address-level2" required><label for="ship-city">City</label></div><div class="fld sel"><select id="ship-state" name="ship-state" autocomplete="address-level1" required><option value="" disabled selected hidden></option><option>Andaman and Nicobar Islands</option><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chandigarh</option><option>Chhattisgarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jammu and Kashmir</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Ladakh</option><option>Lakshadweep</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Puducherry</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option></select><label for="ship-state">State</label></div><div class="fld"><input id="ship-zip" name="ship-zip" type="text" placeholder=" " autocomplete="postal-code" inputmode="numeric" pattern="[1-9][0-9]{5}" maxlength="6" required><label for="ship-zip">PIN code</label></div></div>
+        <div class="fld"><input id="ship-phone" name="ship-phone" type="tel" placeholder=" " autocomplete="tel" inputmode="tel" required pattern="[+]?[0-9 ]{10,15}" data-msg="Enter a valid phone number"><label for="ship-phone">Phone</label></div>
+        <label class="chk"><input type="checkbox" name="save"> Save this information for next time</label>
+      </section>
+
+      <section class="sec">
+        <div class="sec-t"><h2>Shipping method</h2></div>
+        <div class="empty" data-ship-empty>Enter your shipping address to view available shipping methods.</div>
+        <div class="box" data-ship-box hidden><label class="opt on"><input type="radio" name="ship-method" checked><span class="grow">Standard shipping</span><b data-ship-price></b></label></div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-t"><h2>Payment</h2></div>
+        <p class="ck-sub">All transactions are secure and encrypted.</p>
+        <div class="box">
+          <label class="opt on"><input type="radio" name="pay" checked><span class="grow">Razorpay Secure (UPI, Cards, Wallets, NetBanking)</span><span class="pills"><span class="pill">UPI</span><span class="pill">CARDS</span><span class="pill">+2</span></span></label>
+          <div class="pay-note"><svg viewBox="-252.3 356.1 163 80.9" aria-hidden="true"><path d="M-108.9 404.1v30c0 1.1-.9 2-2 2H-231c-1.1 0-2-.9-2-2v-75c0-1.1.9-2 2-2h120.1c1.1 0 2 .9 2 2v37m-124.1-29h124.1"/><circle cx="-227.8" cy="361.9" r="1.8"/><circle cx="-222.2" cy="361.9" r="1.8"/><circle cx="-216.6" cy="361.9" r="1.8"/><path d="M-128.7 400.1H-92m-3.6-4.1 4 4.1-4 4.1"/></svg>After clicking “Pay now”, you will be redirected to Razorpay Secure (UPI, Cards, Wallets, NetBanking) to complete your purchase securely.</div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-t"><h2>Billing address</h2></div>
+        <div class="box">
+          <label class="opt on"><input type="radio" name="bill" value="same" checked><span class="grow">Same as shipping address</span></label>
+          <label class="opt"><input type="radio" name="bill" value="diff"><span class="grow">Use a different billing address</span></label>
+          <div class="billing-form" data-billing hidden><div class="fld sel"><select id="bill-country" name="bill-country" autocomplete="country-name"><option>India</option></select><label for="bill-country">Country/Region</label></div>
+          <div class="row2"><div class="fld"><input id="bill-first" name="bill-first" type="text" placeholder=" " autocomplete="given-name"><label for="bill-first">First name (optional)</label></div><div class="fld"><input id="bill-last" name="bill-last" type="text" placeholder=" " autocomplete="family-name"><label for="bill-last">Last name</label></div></div>
+          <div class="fld"><input id="bill-address1" name="bill-address1" type="text" placeholder=" " autocomplete="address-line1"><label for="bill-address1">Address</label></div>
+          <div class="fld"><input id="bill-address2" name="bill-address2" type="text" placeholder=" " autocomplete="address-line2"><label for="bill-address2">Apartment, suite, etc. (optional)</label></div>
+          <div class="row3"><div class="fld"><input id="bill-city" name="bill-city" type="text" placeholder=" " autocomplete="address-level2"><label for="bill-city">City</label></div><div class="fld sel"><select id="bill-state" name="bill-state" autocomplete="address-level1"><option value="" disabled selected hidden></option><option>Andaman and Nicobar Islands</option><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chandigarh</option><option>Chhattisgarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jammu and Kashmir</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Ladakh</option><option>Lakshadweep</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Puducherry</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option></select><label for="bill-state">State</label></div><div class="fld"><input id="bill-zip" name="bill-zip" type="text" placeholder=" " autocomplete="postal-code" inputmode="numeric" pattern="[1-9][0-9]{5}" maxlength="6"><label for="bill-zip">PIN code</label></div></div></div>
+        </div>
+      </section>
+
+      <button class="pay" type="submit">Pay now</button>
+      <div class="notice" role="status" data-notice><b>Online orders are not open yet.</b>Nothing has been charged and none of your details were saved or sent. For enquiries, write to <a href="mailto:care@embraecare.com">care@embraecare.com</a> or WhatsApp <a href="https://wa.me/918600411991">+91 86004 11991</a>.</div>
+    </form>
+
+    <nav class="ck-foot" aria-label="Policies">
+      <a href="#">Refund policy</a><a href="#">Shipping policy</a><a href="#">Privacy policy</a><a href="#">Terms of service</a><a href="#footer">Contact</a>
+    </nav>
+  </div></main>
+
+  <aside class="ck-side" aria-label="Order summary"><div><div class="ck-line"><span class="thumb"><svg viewBox="0 0 220 320" aria-hidden="true"><use href="#p-reset"/></svg><span class="ck-badge" data-qty>1</span></span>
+        <span class="nm"><b>Reset Cleanser</b><small>100 ml</small></span><span data-line>₹899.00</span></div>
+      <div class="disc"><div class="fld"><input id="disc-d" type="text" placeholder=" " autocomplete="off"><label for="disc-d">Discount code</label></div><button type="button" data-disc>Apply</button></div>
+      <p class="disc-msg" role="alert">Enter a valid discount code</p>
+      <div class="tot">
+        <div><span>Subtotal · <span data-items>1 item</span></span><span data-sub>₹899.00</span></div>
+        <div><span>Shipping</span><span class="muted" data-ship>Enter shipping address</span></div>
+        <div class="grand"><span>Total</span><span><small>INR</small><span data-total>₹899.00</span></span></div>
+        <p class="tax">MRP inclusive of all taxes</p>
+      </div></div></aside>
+</div>
+</div>
+<script>
+(function(){
+  var PRICE=899, FREE_FROM=999, RATE=null;
+  var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  function inr(n){ return '₹'+n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2}); }
+  function set(sel,v){ $$(sel).forEach(function(e){e.textContent=v}); }
+  var sub=PRICE, form=$('#ck');
+  /* called by the router each time the checkout view opens */
+  window.EmbraeCheckout=function(q){ q=(q>=1&&q<=9)?q:1; sub=PRICE*q;
+    set('[data-qty]',q); set('[data-line]',inr(sub)); set('[data-sub]',inr(sub)); set('[data-items]',q+(q>1?' items':' item')); ship(); };
+  /* shipping: shown once the PIN code is complete, like Shopify */
+  function ship(){
+    var ok=/^[1-9][0-9]{5}$/.test($('#ship-zip').value)&&$('#ship-state').value;
+    $('[data-ship-empty]').hidden=!!ok; $('[data-ship-box]').hidden=!ok;
+    var cost=null, label='Enter shipping address';
+    if(ok){ if(sub>=FREE_FROM){cost=0;label='FREE'} else if(RATE!==null){cost=RATE;label=inr(RATE)} else {label='Calculated at launch'} }
+    set('[data-ship-price]',label); set('[data-ship]',label);
+    $$('[data-ship]').forEach(function(e){ e.classList.toggle('muted',cost===null); });
+    set('[data-total]',inr(sub+(cost||0)));
+  }
+  ['#ship-zip','#ship-state'].forEach(function(s){ $(s).addEventListener('input',ship); $(s).addEventListener('change',ship); }); ship();
+  /* radio rows */
+  $$('.opt input[type=radio]').forEach(function(r){ r.addEventListener('change',function(){
+    $$('input[name="'+r.name+'"]').forEach(function(x){ x.closest('.opt').classList.toggle('on',x.checked); });
+    if(r.name==='bill'){ var d=$('[data-billing]'), diff=r.value==='diff'&&r.checked; d.hidden=!diff;
+      $$('#bill-last,#bill-address1,#bill-city,#bill-state,#bill-zip').forEach(function(f){ f.required=diff; }); }
+  }); });
+  /* discount: no codes exist yet */
+  $$('[data-disc]').forEach(function(b){ b.addEventListener('click',function(){ var m=b.parentNode.nextElementSibling; m.classList.toggle('on',true); }); });
+  /* validation in Shopify's style; nothing is ever submitted */
+  function msgFor(f){ var w=f.closest('.fld'); if(!w) return; var m=$('.ck-msg',w); if(!m){ m=document.createElement('p'); m.className='ck-msg'; w.appendChild(m); }
+    var l=$('label',w).textContent.replace(' (optional)',''); l=l.replace(/^[A-Z][a-z]/,function(x){return x.toLowerCase()}); if(l==='phone') l='phone number';
+    m.textContent=f.validity.valueMissing?('Enter '+(/^[aeiou]/.test(l)?'an ':'a ')+l):(f.dataset.msg||('Enter a valid '+l)); }
+  $$('input,select',form).forEach(function(f){ f.addEventListener('input',function(){ var w=f.closest('.fld'); if(w&&f.checkValidity()) w.classList.remove('bad'); }); });
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); var first=null;
+    $$('input,select',form).forEach(function(f){ var w=f.closest('.fld'); if(!w) return; var bad=!f.checkValidity(); w.classList.toggle('bad',bad); if(bad){ msgFor(f); if(!first) first=f; } });
+    var n=$('[data-notice]');
+    if(first){ n.classList.remove('on'); first.focus(); return; }
+    n.classList.add('on'); n.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+})();
+</script>
+<script>
+/* one file, two views: #checkout[?qty=N] shows the checkout, any other hash shows the product page */
+(function(){
+  var shop=document.getElementById('shop'), ck=document.getElementById('checkout'), title=document.title;
+  function route(){
+    var h=location.hash, on=h.indexOf('#checkout')===0;
+    shop.hidden=on; ck.hidden=!on;
+    if(on){ var m=h.match(/qty=(\d+)/); window.EmbraeCheckout(m?+m[1]:1); document.title='Checkout - EMBRAE'; window.scrollTo(0,0); }
+    else { document.title=title; var t=h.length>1&&document.getElementById(h.slice(1)); if(t) t.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange',route); route();
 })();
 </script>
 </body>
